@@ -633,3 +633,13 @@ footer {
         scroll-behavior: auto !important;
     }
   }
+/* Content visibility fix */
+
+.about-card,
+.skill-card,
+.tool-card,
+.project-card,
+.education-card {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
